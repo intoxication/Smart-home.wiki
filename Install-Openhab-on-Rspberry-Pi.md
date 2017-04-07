@@ -45,4 +45,22 @@ Check your current Java version by opening a command line console and typing **#
 
 #sudo systemctl enable openhab2.service
 
+## Service Control
+Learn about the current service status
+
+#sudo systemctl status openhab2.service
+  
+(Re-)Start openHAB (background service)
+
+#sudo systemctl restart openhab2.service
+  
+Stop the openHAB background service
+
+#sudo systemctl stop openhab2.service
+  
+Make openHAB automatically start after booting the Linux host
+
+#sudo systemctl daemon-reload
+
+#sudo systemctl enable openhab2.service
 
