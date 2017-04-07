@@ -64,3 +64,5 @@ Make openHAB automatically start after booting the Linux host
 
 #sudo systemctl enable openhab2.service
 
+openHAB 2 Portal at http://openhab-device:8080 
+
