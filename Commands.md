@@ -2,7 +2,7 @@ ifconfig
 
  uname -a
 
-# Install WIFI Driver
+### Install WIFI Driver
 
  sudo wget http://www.fars-robotics.net/install-wifi -O /usr/bin/install-wifi
 
