@@ -13,3 +13,5 @@ sudo /etc/init.d/mosquitto start
 (only needed this time, as it should start automatically on reboot)
 
 That will give you a mosquitto broker running on your pi
+
+mosquitto_sub -d -t hello/world
